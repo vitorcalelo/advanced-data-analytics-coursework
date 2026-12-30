@@ -3,16 +3,16 @@ SQL, ETL, business analytics, data storytelling, pipelines, dashboards, and mach
 
 ## 📌 Projects Index
 
-| Sprint | Topic / Project | Main Technologies | Status |
-| :---: | :--- | :--- | :---: |
-| **07** | [SQL Data Collection](sprint-07-sql-data-collection/Notebooks/eda_and_hypothesis_testing.ipynb) | SQL, Python | Completed |
-| **08** | [Business Analytics](sprint-08-business-analytics/business_analytics.ipynb) | Python, Pandas, Matplotlib | Completed |
-| **09** | [A/B Testing](sprint-09-data-driven-decision-making/AB_testing.ipynb) | Python, SciPy, Matplotlib | Completed |
-| **10** | [Data Storytelling](sprint-10-data-storytelling/data_storytelling.ipynb) | Python, Seaborn, Matplotlib | Completed |
-| **11** | [Integrated Project 2](sprint-11-integrated-project-2/integrated_project_2.ipynb) | Python, Pandas, SQL | Completed |
-| **12** | [Tableau Dashboards](sprint-12-data-visualization-tableau) | Tableau, Python, SQL | Completed |
-| **13** | [Forecasting and Predictions](sprint-13-forecasting-and-predictions/forecasting_and_predictions.ipynb) | Machine Learning, SciPy | Under Review |
-| **14** | [Capstone Project](sprint-14-capstone-project) | Python, SQL, A/B Testing, Tableau | Under Review |
+| Project | Topic / Description | Technologies | Status |
+| :--- | :--- | :--- | :--- |
+| **[SQL Data Collection & Analysis](sprint-07-sql-data-collection)** | Web scraping, SQL queries, and hypothesis testing | SQL, Python | Completed |
+| **[Product & Marketing Metrics](sprint-08-business-analytics)** | Cohort analysis, retention, LTV, and CAC | Python, Pandas, Matplotlib | Completed |
+| **[Experiments & A/B Testing](sprint-09-data-driven-decision-making)** | Hypothesis prioritization and statistical evaluation | Python, SciPy, Matplotlib | Completed |
+| **[Data Storytelling](sprint-10-data-storytelling)** | Visual presentation and data narrative | Python, Seaborn, Matplotlib | Completed |
+| **[Integrated Project II](sprint-11-integrated-project-2)** | Exploratory analysis and statistical validation | Python, Pandas, SQL | Completed |
+| **[Tableau Interactive Dashboards](sprint-12-data-visualization-tableau)** | Trend visualization and video metrics | Tableau, Python, SQL | Completed |
+| **[Churn Prediction & Clustering](sprint-13-forecasting-and-predictions)** | Supervised and unsupervised machine learning | Scikit-Learn, SciPy | Under Review |
+| **[Capstone Project](sprint-14-capstone-project)** | End-to-end decomposition, A/B testing, and SQL analysis | Python, SQL, Tableau | Under Review |
 
 ### 🏆 Capstone Project Breakdown (Sprint 14)
 * **Data Decomposition & EDA** (`sprint-14-capstone-project/decomposition_assignment/decomposition_assignment.ipynb`) — *Under Review*
